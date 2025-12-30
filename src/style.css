@@ -1,17 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: black;
+}
 .container {
+  background-color: black;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  color: white;
   display: flex;
-    flex-wrap: wrap;
-  gap: 16px;
+  flex-wrap: wrap;
+  gap: 55px;
 }
 
 .card {
-  border: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  width: calc(50% - 30px);
+  border: 1px solid #ccc;
   padding: 10px;
   border-radius: 10px;
-  text-align: center;
+  text-align: space;
+}
+.card-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+.card-info {
+  margin-left: 10px;
 }
 
 .card img {
-  width: 100%;
-  border-radius: 8px;
+  width: 80% 20px;
+  border-radius: 10px;
 }

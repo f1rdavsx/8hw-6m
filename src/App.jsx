@@ -21,15 +21,22 @@ function App() {
     <div className="container">
       {characters.map(character => (
         <div key={character.id} className="card">
-
+<div className="card-body">
           <img src={character.image}
            alt={character.name} />
-          <h3>{character.name}</h3>
+           <div className="card-info">
+
+                    <h3>{character.name}</h3>
           <p>Статус: 
             {character.status}
-
           </p>
           <p>Вид: {character.species}</p>
+           </div>
+        
+           </div>
+      
+          
+
         </div>
       ))}
     </div>
